@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     name: Delete old test images
     steps:
-      - uses: snok/container-retention-policy@v3.0.0
+      - uses: snok/container-retention-policy@v3.1.0
         with:
           account: user
           token: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
